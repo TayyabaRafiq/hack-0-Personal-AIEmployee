@@ -1,0 +1,1 @@
+Skill: After every task, update Dashboard.md with latest activity

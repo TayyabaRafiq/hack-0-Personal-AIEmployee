@@ -1,0 +1,1 @@
+Skill: Process any file in Needs_Action → create Plan → move to Done when complete
