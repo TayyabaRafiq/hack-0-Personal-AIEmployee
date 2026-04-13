@@ -1,0 +1,22 @@
+# Secrets
+credentials.json
+*.env
+token.pickle
+
+# Logs
+*.log
+Logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# System
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PM2
+.pm2/
